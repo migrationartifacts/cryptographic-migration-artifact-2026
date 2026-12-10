@@ -1,0 +1,10 @@
+numpy
+pandas
+networkx
+matplotlib
+scipy
+requests
+tqdm
+seaborn
+ipywidgets
+jupyter
